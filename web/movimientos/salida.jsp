@@ -230,24 +230,32 @@ if("salida_ok".equals(msg)){
 %>
 
 <div class="alert alert-success">
+    ✅ Salida de repuesto registrada correctamente.
+</div>
 
-✅ Salida de repuesto registrada correctamente.
+<%
+}else if("stock_insuficiente".equals(msg)){
+%>
 
+<div class="alert alert-danger">
+    ❌ Stock insuficiente. La cantidad solicitada es mayor que el stock disponible.
+</div>
+
+<%
+}else if("cantidad_invalida".equals(msg)){
+%>
+
+<div class="alert alert-warning">
+    ⚠️ La cantidad debe ser mayor que cero.
 </div>
 
 <%
 }else if("error_salida".equals(msg)){
 %>
 
-
 <div class="alert alert-danger">
-
-❌ No se pudo registrar la salida.
-
-Verifique el stock disponible.
-
+    ❌ Ocurrió un error al registrar la salida.
 </div>
-
 
 <%
 }
